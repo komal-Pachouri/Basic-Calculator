@@ -25,7 +25,7 @@ body{
     text-align: right;
     border: none;
     outline: none;
-    background: #f3f3f3;
+    background: #ece2e2e9;
     /* padding: 10px; */
     border-radius: 8px;
 }
@@ -60,6 +60,7 @@ button:hover{
     top: 20px;
     right: 20px;
     background: #fff;
+    color: white;
     border:  none;
     padding: 8px 10px;
     border-radius: 50%;
@@ -69,7 +70,8 @@ button:hover{
 }
 
 #toggle-theme:hover{
-    background: #ddd;
+    background: #191717;
+    color: white;
 }
 
 /* darkmode */
@@ -91,7 +93,7 @@ button:hover{
     border-radius: 10px;
 }
 .dark-mode .calculator{
-    background: #282525;
+    background: #2c2c2c;
     color: #fff;
 }
 .dark-mode button{
